@@ -22,6 +22,7 @@ from sklearn.model_selection import train_test_split
 
 import config
 from src import data_cleaning as dc
+from src import portable_xgb  # noqa: F401  (saved XGBoost models load on any OS)
 from src import eda
 from src import model_evaluation as ev
 from src import plotting as P
