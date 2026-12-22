@@ -1,0 +1,23 @@
+task,factor,profile,chosen,best_mean,rule,chosen_score,best_score,noise_band(1 std)
+stage1,imputation,scaled,mean,mean,simplest within 1 std,0.7571,0.7571,0.0204
+stage1,imputation,tree,none,none,fixed by requirement/principle (ablation reported),0.9717,0.9717,0.0081
+stage1,missing_indicators,scaled,True,False,fixed by requirement/principle (ablation reported),0.7565,0.759,0.0177
+stage1,missing_indicators,tree,True,False,fixed by requirement/principle (ablation reported),0.9717,0.973,0.0078
+stage1,fti_recompute,scaled,True,False,fixed by requirement/principle (ablation reported),0.7565,0.7574,0.0209
+stage1,fti_recompute,tree,True,True,fixed by requirement/principle (ablation reported),0.9717,0.9717,0.0081
+stage1,feature_engineering,scaled,True,True,fixed by requirement/principle (ablation reported),0.7565,0.7565,0.022
+stage1,feature_engineering,tree,True,False,fixed by requirement/principle (ablation reported),0.9717,0.9737,0.0081
+stage1,scaling,scaled,robust,robust,simplest within 1 std,0.8041,0.8041,0.0221
+stage1,scaling_trees,tree,none,standard,simplest within 1 std,0.9717,0.9724,0.0079
+stage1,outliers,scaled,none,winsorize,simplest within 1 std,0.7565,0.7681,0.0196
+stage1,outliers,tree,none,iqr_clip,simplest within 1 std,0.9717,0.9721,0.0074
+stage1,transform,scaled,none,yeo-johnson,simplest within 1 std,0.7565,0.7595,0.0263
+stage1,transform,tree,none,yeo-johnson,simplest within 1 std,0.9717,0.9719,0.0078
+stage1,feature_selection,scaled,mutual_info,l1,simplest within 1 std,0.7946,0.8072,0.0199
+stage1,feature_selection,tree,none,none,simplest within 1 std,0.9717,0.9717,0.0081
+stage1,imbalance,scaled,none,none,simplest within 1 std,0.8108,0.8108,0.0177
+stage1,imbalance,tree,none,none,simplest within 1 std,0.9717,0.9717,0.0081
+stage2,imbalance,scaled,none,none,simplest within 1 std,0.8879,0.8879,0.0193
+stage2,imbalance,tree,none,class_weight,simplest within 1 std,0.9528,0.9569,0.0113
+flat,imbalance,scaled,none,none,simplest within 1 std,0.747,0.747,0.0184
+flat,imbalance,tree,none,none,simplest within 1 std,0.9045,0.9045,0.0063

@@ -1,0 +1,32 @@
+column,type,role,meaning,n_missing,pct_missing,n_unique,example
+age,numerical,feature,Age in years,0,0.0,100,29
+sex,categorical,feature,Sex (F / M),307,3.3,2,F
+on_thyroxine,numerical,scope rule only (dropped),Currently taking thyroxine (thyroid hormone),0,0.0,2,f
+query_on_thyroxine,numerical,feature,Unsure whether on thyroxine,0,0.0,2,f
+on_antithyroid_meds,numerical,scope rule only (dropped),Taking antithyroid medication,0,0.0,2,f
+sick,numerical,feature,Patient reports being sick,0,0.0,2,f
+pregnant,numerical,feature,Pregnant,0,0.0,2,f
+thyroid_surgery,numerical,scope rule only (dropped),History of thyroid surgery,0,0.0,2,f
+I131_treatment,numerical,scope rule only (dropped),Radio-iodine (I-131) treatment,0,0.0,2,f
+query_hypothyroid,numerical,feature,Referring doctor suspects hypothyroidism,0,0.0,2,t
+query_hyperthyroid,numerical,feature,Referring doctor suspects hyperthyroidism,0,0.0,2,f
+lithium,numerical,feature,Taking lithium (affects the thyroid),0,0.0,2,f
+goitre,numerical,feature,Goitre (enlarged thyroid),0,0.0,2,f
+tumor,numerical,feature,Tumour,0,0.0,2,f
+hypopituitary,numerical,feature,Under-active pituitary gland,0,0.0,2,f
+psych,numerical,feature,Psychiatric condition,0,0.0,2,f
+TSH_measured,boolean,feature,Whether TSH was measured (test ordered),0,0.0,2,t
+TSH,numerical,feature,Thyroid-stimulating hormone (mIU/L),842,9.2,369,0.3
+T3_measured,boolean,feature,Whether T3 was measured (test ordered),0,0.0,2,f
+T3,numerical,feature,Triiodothyronine (nmol/L),2604,28.4,85,1.9
+TT4_measured,boolean,feature,Whether TT4 was measured (test ordered),0,0.0,2,f
+TT4,numerical,feature,Total thyroxine (nmol/L),442,4.8,287,128.0
+T4U_measured,boolean,feature,Whether T4U was measured (test ordered),0,0.0,2,f
+T4U,numerical,feature,Thyroxine uptake (binding-capacity ratio),809,8.8,176,1.02
+FTI_measured,boolean,feature,Whether FTI was measured (test ordered),0,0.0,2,f
+FTI,numerical,feature,Free thyroxine index = TT4 / T4U,802,8.7,323,47.0
+TBG_measured,boolean,dropped (96 % missing),Whether TBG was measured (test ordered),0,0.0,2,f
+TBG,numerical,dropped (96 % missing),Thyroxine-binding globulin,8823,96.2,66,11.0
+referral_source,categorical,feature,Unit / hospital that referred the sample,0,0.0,6,other
+target,categorical,target,UCI diagnosis letter code,0,0.0,32,-
+patient_id,numerical,identifier (not a feature),Record id (YYMMDD + sequence),0,0.0,9172,840801013

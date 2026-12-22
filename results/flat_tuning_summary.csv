@@ -1,0 +1,4 @@
+model,trials,seconds,baseline_cv,best_trial_cv,kept,params
+xgboost,40,128.3,0.9079871147073051,0.9164369715444721,tuned,"{""n_estimators"": 100, ""learning_rate"": 0.13527763689253022, ""max_depth"": 5, ""subsample"": 0.7624041787104581, ""colsample_bytree"": 0.5835997815208553, ""min_child_weight"": 0.8181641126317554, ""reg_lambda"": 0.002573603163094094, ""reg_alpha"": 0.01956284553835239}"
+lightgbm,40,189.8,0.9078548650093629,0.9164954144002293,tuned,"{""n_estimators"": 150, ""learning_rate"": 0.19805609889372255, ""num_leaves"": 26, ""colsample_bytree"": 0.8622766646871198, ""subsample"": 0.9894803920813575, ""min_child_samples"": 26, ""reg_lambda"": 1.3254506620694424}"
+decision_tree,40,9.6,0.9013149532823668,0.8995461887778664,baseline (tuning did not help),{}

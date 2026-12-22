@@ -1,0 +1,12 @@
+step,rows_before,rows_after,rows_removed,reason,detail
+Map UCI diagnosis codes to functional classes,9172,9172,0,4 classes by thyroid function; X|Y -> Y; hypo/hyper win in multi-code diagnoses,"{'Normal': 6771, 'Other': 1125, 'Hypothyroid': 659, 'Treatment': 389, 'Hyperthyroid': 228}"
+Remove patients already receiving thyroid treatment,9172,7609,1563,"Flags on_thyroxine / on_antithyroid_meds / I131_treatment / thyroid_surgery; their labs reflect the treatment, and they already have a diagnosis","per flag {'on_thyroxine': 1240, 'on_antithyroid_meds': 116, 'I131_treatment': 169, 'thyroid_surgery': 134}; labels of removed patients {'Normal': 1057, 'Treatment': 377, 'Other': 67, 'Hypothyroid': 46, 'Hyperthyroid': 16}"
+Remove untreated records whose label is a treatment-status code (L-Q),7609,7597,12,"Label says 'on treatment' while every treatment flag says 'no': the target cannot be mapped to one of the 4 classes and the record contradicts itself (data-quality issue, reported, not guessed)","codes {'L': 8, 'O': 4}"
+Remove exact duplicate records,7597,7588,9,Identical in every original field except patient_id; a copy in both train and test inflates scores,
+Set impossible ages (> 100) to missing,7588,7588,0,"Data-entry errors (e.g. 65,526); set to NaN and filled later by the train-fitted imputer, instead of deleting a row whose lab results are valid","values [455, 65511, 65512, 65526]"
+Pregnant patient with missing sex -> female,7588,7588,0,Logical deduction supported by the record itself (not a statistical guess),4 records corrected; pregnant & male contradictions found: 0
+Check '<lab>_measured' flags against the values,7588,7588,0,The flags are exact missing-value indicators (test ordered or not); kept as features,"mismatches per lab {'TSH': 0, 'T3': 0, 'TT4': 0, 'T4U': 0, 'FTI': 0}"
+Drop TBG and TBG_measured,7588,7588,0,TBG is missing for 96.0% of in-scope patients; imputing it would invent data,
+Drop the 4 treatment columns,7588,7588,0,"Constant ('f') after the scope rule, so they carry no information",
+Exclude patient_id from features,7588,7588,0,An identifier has no medical meaning; kept only as a record key,
+Final modelling table,7588,7588,0,t/f -> 1/0; numeric labs as floats,"{'Normal': 5707, 'Other': 1056, 'Hypothyroid': 613, 'Hyperthyroid': 212}"

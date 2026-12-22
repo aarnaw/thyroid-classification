@@ -1,0 +1,15 @@
+{
+  "TSH present": {
+    "patients": 1364,
+    "abnormal": 342,
+    "screening_recall": 1.0,
+    "screening_precision": 0.872
+  },
+  "TSH missing": {
+    "patients": 154,
+    "abnormal": 34,
+    "screening_recall": 0.882,
+    "screening_precision": 0.476
+  },
+  "age_missing_share_train": 0.0007
+}

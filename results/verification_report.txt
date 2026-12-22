@@ -1,0 +1,16 @@
+PASS  1. output files exist  - 13 result files, 50 figures
+PASS  2. all 30 saved pipelines load & predict  - 30 pipelines loaded and predicted
+PASS  3. saved model reproduces training-time test predictions  - 1518 test patients: identical predictions and risk scores
+PASS  4. saved metrics reproduced  - two-stage test macro-F1 0.8733 matches final_comparison.csv
+      clear hypothyroid (TSH 60, low T4): Hypothyroid (risk 1.00)
+      clear hyperthyroid (TSH 0.01, high T3/T4): Hyperthyroid (risk 0.99)
+      typical normal: Normal (risk 0.00)
+      only TSH measured (others missing): Hypothyroid (risk 0.98)
+      no lab tests at all: Other (risk 0.35)
+      FTI missing but TT4 & T4U present: Normal (risk 0.00)
+      unseen referral source + impossible age: Normal (risk 0.00)
+PASS  5. valid / missing / odd inputs  - 7 inputs OK; textbook hypo/hyper/normal predicted correctly
+PASS  6. every target class is predicted  - Normal: predicted 1063x, recall 0.927; Hypothyroid: predicted 130x, recall 0.992; Hyperthyroid: predicted 43x, recall 0.762; Other: predicted 282x, recall 0.953
+PASS  7. app input path == dataset path  - 60 random test patients give identical predictions through the app input path
+
+0 failure(s)

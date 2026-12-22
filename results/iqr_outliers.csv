@@ -1,0 +1,6 @@
+lab,lower_fence,upper_fence,n_outliers,pct_rows,pct_abnormal_among_outliers,pct_abnormal_overall
+TSH,-2.55,5.85,552,9.1,92.0,24.8
+T3,0.3,3.5,245,4.0,82.0,24.8
+TT4,33.5,173.5,316,5.2,93.4,24.8
+T4U,0.535,1.375,256,4.2,72.7,24.8
+FTI,46.5,170.5,379,6.2,90.5,24.8

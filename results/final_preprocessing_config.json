@@ -1,0 +1,86 @@
+{
+  "stage1": {
+    "scaled": {
+      "imputer": "mean",
+      "missing_indicators": true,
+      "recompute_fti": true,
+      "engineer": true,
+      "outliers": "none",
+      "transform": "none",
+      "scaler": "robust",
+      "selection": "mutual_info",
+      "n_features": 15,
+      "min_votes": 3,
+      "imbalance": "none"
+    },
+    "tree": {
+      "imputer": "none",
+      "missing_indicators": true,
+      "recompute_fti": true,
+      "engineer": true,
+      "outliers": "none",
+      "transform": "none",
+      "scaler": "none",
+      "selection": "none",
+      "n_features": 15,
+      "min_votes": 3,
+      "imbalance": "none"
+    }
+  },
+  "stage2": {
+    "scaled": {
+      "imputer": "mean",
+      "missing_indicators": true,
+      "recompute_fti": true,
+      "engineer": true,
+      "outliers": "none",
+      "transform": "none",
+      "scaler": "robust",
+      "selection": "mutual_info",
+      "n_features": 15,
+      "min_votes": 3,
+      "imbalance": "none"
+    },
+    "tree": {
+      "imputer": "none",
+      "missing_indicators": true,
+      "recompute_fti": true,
+      "engineer": true,
+      "outliers": "none",
+      "transform": "none",
+      "scaler": "none",
+      "selection": "none",
+      "n_features": 15,
+      "min_votes": 3,
+      "imbalance": "none"
+    }
+  },
+  "flat": {
+    "scaled": {
+      "imputer": "mean",
+      "missing_indicators": true,
+      "recompute_fti": true,
+      "engineer": true,
+      "outliers": "none",
+      "transform": "none",
+      "scaler": "robust",
+      "selection": "mutual_info",
+      "n_features": 15,
+      "min_votes": 3,
+      "imbalance": "none"
+    },
+    "tree": {
+      "imputer": "none",
+      "missing_indicators": true,
+      "recompute_fti": true,
+      "engineer": true,
+      "outliers": "none",
+      "transform": "none",
+      "scaler": "none",
+      "selection": "none",
+      "n_features": 15,
+      "min_votes": 3,
+      "imbalance": "none"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "best": "lightgbm",
+  "primary": "macro_f1",
+  "cv_mean": 0.9161218941662399,
+  "cv_std": 0.006640554273556503,
+  "params": {
+    "n_estimators": 150,
+    "learning_rate": 0.19805609889372255,
+    "num_leaves": 26,
+    "colsample_bytree": 0.8622766646871198,
+    "subsample": 0.9894803920813575,
+    "min_child_samples": 26,
+    "reg_lambda": 1.3254506620694424
+  },
+  "prep": {
+    "imputer": "none",
+    "missing_indicators": true,
+    "recompute_fti": true,
+    "engineer": true,
+    "outliers": "none",
+    "transform": "none",
+    "scaler": "none",
+    "selection": "none",
+    "n_features": 15,
+    "min_votes": 3,
+    "imbalance": "none"
+  },
+  "within_one_std_of_best": [
+    "lightgbm",
+    "xgboost"
+  ]
+}

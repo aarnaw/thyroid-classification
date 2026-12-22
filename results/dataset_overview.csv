@@ -1,0 +1,10 @@
+item,value
+raw records,9172
+raw columns,31
+modelling patients,7588
+model input columns (before preprocessing),23
+numerical inputs,6
+categorical inputs,2
+boolean inputs,15
+patients with no lab test at all,273
+visit dates (from patient_id),840801 to 870119 (YYMMDD)

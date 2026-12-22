@@ -1,0 +1,132 @@
+{
+  "stage1_model": "xgboost",
+  "stage2_model": "xgboost",
+  "flat_model": "lightgbm",
+  "calibration": "isotonic",
+  "threshold": {
+    "threshold": 0.2,
+    "precision": 0.8577235772357723,
+    "recall": 0.9813953488372092,
+    "rule": "max recall subject to precision >= 0.85"
+  },
+  "precision_target": 0.85,
+  "stage1_prep": {
+    "imputer": "none",
+    "missing_indicators": true,
+    "recompute_fti": true,
+    "engineer": true,
+    "outliers": "none",
+    "transform": "none",
+    "scaler": "none",
+    "selection": "none",
+    "n_features": 15,
+    "min_votes": 3,
+    "imbalance": "none"
+  },
+  "stage2_prep": {
+    "imputer": "none",
+    "missing_indicators": true,
+    "recompute_fti": true,
+    "engineer": true,
+    "outliers": "none",
+    "transform": "none",
+    "scaler": "none",
+    "selection": "none",
+    "n_features": 15,
+    "min_votes": 3,
+    "imbalance": "none"
+  },
+  "stage1_params": {
+    "n_estimators": 100,
+    "learning_rate": 0.05676013644966018,
+    "max_depth": 8,
+    "subsample": 0.8102091865235629,
+    "colsample_bytree": 0.8096675817725327,
+    "min_child_weight": 0.899636356333815,
+    "reg_lambda": 0.04941735524619188,
+    "reg_alpha": 0.28988323753089623
+  },
+  "stage2_params": {
+    "n_estimators": 250,
+    "learning_rate": 0.17892543238784414,
+    "max_depth": 9,
+    "subsample": 0.8613178111996425,
+    "colsample_bytree": 0.5935737645889367,
+    "min_child_weight": 0.7082899532435327,
+    "reg_lambda": 0.006180838821081786,
+    "reg_alpha": 0.001151287813986245
+  },
+  "test_results": {
+    "Dummy (always Normal)": {
+      "accuracy": 0.7523,
+      "macro_precision": 0.1881,
+      "macro_recall": 0.25,
+      "macro_f1": 0.2147,
+      "weighted_f1": 0.646,
+      "balanced_accuracy": 0.25,
+      "mcc": 0.0,
+      "screening_recall": 0.0,
+      "screening_precision": 0.0,
+      "missed_abnormal": 376,
+      "false_alarms": 0,
+      "roc_auc_ovr": NaN,
+      "pr_auc_ovr": NaN
+    },
+    "Clinical rule (TSH outside 0.4-4.0)": {
+      "accuracy": 0.6818,
+      "macro_precision": 0.3835,
+      "macro_recall": 0.6256,
+      "macro_f1": 0.4333,
+      "weighted_f1": 0.6728,
+      "balanced_accuracy": 0.6256,
+      "mcc": 0.341,
+      "screening_recall": 0.5851,
+      "screening_precision": 0.4583,
+      "missed_abnormal": 156,
+      "false_alarms": 260,
+      "roc_auc_ovr": NaN,
+      "pr_auc_ovr": NaN
+    },
+    "Flat 4-class (LightGBM)": {
+      "accuracy": 0.9466,
+      "macro_precision": 0.8761,
+      "macro_recall": 0.8712,
+      "macro_f1": 0.8731,
+      "weighted_f1": 0.9464,
+      "balanced_accuracy": 0.8712,
+      "mcc": 0.8697,
+      "screening_recall": 0.9176,
+      "screening_precision": 0.9055,
+      "missed_abnormal": 31,
+      "false_alarms": 36,
+      "roc_auc_ovr": 0.9935,
+      "pr_auc_ovr": 0.9361
+    },
+    "Two-stage (XGBoost -> XGBoost)": {
+      "accuracy": 0.9315,
+      "macro_precision": 0.8479,
+      "macro_recall": 0.9084,
+      "macro_f1": 0.8733,
+      "weighted_f1": 0.9349,
+      "balanced_accuracy": 0.9084,
+      "mcc": 0.8509,
+      "screening_recall": 0.9894,
+      "screening_precision": 0.8176,
+      "missed_abnormal": 4,
+      "false_alarms": 83,
+      "roc_auc_ovr": 0.9941,
+      "pr_auc_ovr": 0.9477
+    }
+  },
+  "train_medians": {
+    "age": 55.0,
+    "TSH": 1.4,
+    "T3": 1.9,
+    "TT4": 102.0,
+    "T4U": 0.95,
+    "FTI": 107.0
+  },
+  "n_train": 6070,
+  "n_test": 1518,
+  "seed": 42
+}

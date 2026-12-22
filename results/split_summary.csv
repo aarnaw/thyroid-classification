@@ -1,0 +1,5 @@
+target_class,test,train,train %,test %
+Normal,1142,4565,75.2,75.2
+Hypothyroid,123,490,8.1,8.1
+Hyperthyroid,42,170,2.8,2.8
+Other,211,845,13.9,13.9

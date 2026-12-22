@@ -1,0 +1,45 @@
+STAGE 1 alone (xgboost, threshold 0.200) - test set
+              precision    recall  f1-score   support
+
+      Normal      0.996     0.927     0.961      1142
+    Abnormal      0.818     0.989     0.895       376
+
+    accuracy                          0.943      1518
+   macro avg      0.907     0.958     0.928      1518
+weighted avg      0.952     0.943     0.944      1518
+
+STAGE 2 alone (xgboost) - TRUE abnormal test patients
+              precision    recall  f1-score   support
+
+ Hypothyroid      0.984     0.992     0.988       123
+Hyperthyroid      0.889     0.762     0.821        42
+       Other      0.949     0.972     0.960       211
+
+    accuracy                          0.955       376
+   macro avg      0.941     0.908     0.923       376
+weighted avg      0.954     0.955     0.954       376
+
+TWO-STAGE end-to-end - test set
+              precision    recall  f1-score   support
+
+      Normal      0.996     0.927     0.961      1142
+ Hypothyroid      0.938     0.992     0.964       123
+Hyperthyroid      0.744     0.762     0.753        42
+       Other      0.713     0.953     0.815       211
+
+    accuracy                          0.931      1518
+   macro avg      0.848     0.908     0.873      1518
+weighted avg      0.945     0.931     0.935      1518
+
+FLAT 4-class (lightgbm) - test set
+              precision    recall  f1-score   support
+
+      Normal      0.973     0.968     0.971      1142
+ Hypothyroid      0.953     0.992     0.972       123
+Hyperthyroid      0.737     0.667     0.700        42
+       Other      0.842     0.858     0.850       211
+
+    accuracy                          0.947      1518
+   macro avg      0.876     0.871     0.873      1518
+weighted avg      0.946     0.947     0.946      1518
+

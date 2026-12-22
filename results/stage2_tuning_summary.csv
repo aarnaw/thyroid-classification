@@ -1,0 +1,11 @@
+model,trials,seconds,baseline_cv,best_trial_cv,kept,params
+logistic_regression,12,18.5,0.8780569596397434,0.8820981490138134,tuned,"{""C"": 55.51721685244721, ""solver"": ""newton-cg""}"
+decision_tree,12,1.7,0.9172653871433333,0.9354430998783819,tuned,"{""max_depth"": 17, ""min_samples_split"": 20, ""min_samples_leaf"": 1, ""ccp_alpha"": 3.4408500933029554e-05, ""criterion"": ""entropy""}"
+random_forest,40,260.0,0.9489040706090816,0.9549559263621749,tuned,"{""n_estimators"": 550, ""max_depth"": 16, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+extra_trees,12,44.6,0.936025168800408,0.9495357325461207,tuned,"{""n_estimators"": 450, ""max_features"": 1.0, ""min_samples_leaf"": 2, ""max_depth"": 10}"
+knn,12,3.0,0.897832576491111,0.9216964432795983,tuned,"{""n_neighbors"": 3, ""weights"": ""distance"", ""metric"": ""manhattan""}"
+svm,12,3.0,0.8830960759245954,0.895385538246044,tuned,"{""kernel"": ""linear"", ""C"": 2.897705266717829}"
+gaussian_nb,12,1.2,0.6978720175876987,0.8411267738244954,tuned,"{""var_smoothing"": 6.148913105232166e-05}"
+adaboost,12,58.6,0.8838990577547566,0.953099524053432,tuned,"{""n_estimators"": 450, ""learning_rate"": 0.011320508115860467, ""base_depth"": 4}"
+xgboost,40,62.3,0.9508412141826824,0.964157032032736,tuned,"{""n_estimators"": 250, ""learning_rate"": 0.17892543238784414, ""max_depth"": 9, ""subsample"": 0.8613178111996425, ""colsample_bytree"": 0.5935737645889367, ""min_child_weight"": 0.7082899532435327, ""reg_lambda"": 0.006180838821081786, ""reg_alpha"": 0.001151287813986245}"
+lightgbm,40,149.6,0.9566614160645125,0.9628448291231375,tuned,"{""n_estimators"": 650, ""learning_rate"": 0.03631280559566562, ""num_leaves"": 14, ""colsample_bytree"": 0.941523441192159, ""subsample"": 0.7601986675162716, ""min_child_samples"": 12, ""reg_lambda"": 0.010230331157030368}"

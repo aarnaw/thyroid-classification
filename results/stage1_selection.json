@@ -1,0 +1,34 @@
+{
+  "best": "xgboost",
+  "primary": "pr_auc",
+  "cv_mean": 0.9818040508380413,
+  "cv_std": 0.0031076242109199,
+  "params": {
+    "n_estimators": 100,
+    "learning_rate": 0.05676013644966018,
+    "max_depth": 8,
+    "subsample": 0.8102091865235629,
+    "colsample_bytree": 0.8096675817725327,
+    "min_child_weight": 0.899636356333815,
+    "reg_lambda": 0.04941735524619188,
+    "reg_alpha": 0.28988323753089623
+  },
+  "prep": {
+    "imputer": "none",
+    "missing_indicators": true,
+    "recompute_fti": true,
+    "engineer": true,
+    "outliers": "none",
+    "transform": "none",
+    "scaler": "none",
+    "selection": "none",
+    "n_features": 15,
+    "min_votes": 3,
+    "imbalance": "none"
+  },
+  "within_one_std_of_best": [
+    "xgboost",
+    "lightgbm",
+    "random_forest"
+  ]
+}

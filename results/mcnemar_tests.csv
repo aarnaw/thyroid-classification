@@ -1,0 +1,3 @@
+comparison,only_two_stage_right,only_other_right,p_value
+two-stage vs flat,25,48,0.009542211425865477
+two-stage vs clinical rule,444,65,2.0446300832016148e-70
